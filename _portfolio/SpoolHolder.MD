@@ -8,7 +8,7 @@ header:
 ---
 ## Overview of the part and application
 
-I designed a spool holder that was designed to add ease to the process of filament printing. The holder allows the user to see the spool and filament, by designing a holder that relocates its position to above the filament printer instead of behind it. This allows students in the Digital Fabrication lab to easily reach the spool for loading/unloading and allows them to see when the filament is running low. This use case was relevant as it serves to enhance the experience of all students who will use the filament printer in the lab, and is meaningful as it can eliminate a pain point for students and decrease the chance of prints failing due to running out of filament. 
+I designed a spool holder to add ease to the process of filament printing. The holder allows the user to see the spool and filament, by designing a holder that relocates its position to above the filament printer instead of behind it. This allows students in the Digital Fabrication lab to easily reach the spool for loading/unloading and allows them to see when the filament is running low. The spool holder serves to enhance the experience of all students who will use the filament printer in the lab, and is meaningful as it can eliminate a pain point for students and decrease the chance of prints failing due to running out of filament. 
 
 ## Preserve and Obstacle Geometry
 
